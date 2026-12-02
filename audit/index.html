@@ -140,16 +140,8 @@ fbq('track', 'PageView');
 </div>
 
 <div class="pf-panel" data-step="6" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 16px">
-<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #F4743B">You're a fit</div>
-<div style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2">Your audit request is in</div>
-<div style="font-size: 15px; color: #BDBDBD">A senior strategist will review your ad account before the call and walk you through what we'd change.</div>
-<div style="background: #1E1E1E; border-radius: 10px; padding: 20px 18px; font-size: 15px; color: #FFFFFF">We'll message you on WhatsApp shortly to fix a time for the call.</div>
-</div>
-
-<div class="pf-panel" data-step="7" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 16px">
-<div style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2">Thanks. We're not the right fit yet.</div>
-<div style="font-size: 15px; color: #BDBDBD">We work best with brands already doing ₹5 lakh+ a month and spending ₹3 lakh+ on ads. We've saved your details and will reach out when you're closer to that stage.</div>
-<button type="button" id="pf-restart" style="min-height: 44px; align-self: flex-start; font: inherit; font-size: 14px; color: #BDBDBD; background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline">Start again</button>
+<div style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2">Thanks, we have your details</div>
+<div style="font-size: 15px; color: #BDBDBD">Our team will contact you shortly.</div>
 </div>
 </div>
 </div>
@@ -691,12 +683,6 @@ try { pgInit(); } catch (e) { }
       go(state.step + 1, true);
     } else if (t.classList.contains('pf-back')) {
       go(Math.max(1, state.step - 1), true);
-    } else if (t.id === 'pf-restart') {
-      state.rev = state.spend = state.challenge = state.timing = '';
-      state.revOk = state.spendOk = false;
-      Array.prototype.forEach.call(apply.querySelectorAll('.pf-opt'), function (b) { b.setAttribute('aria-pressed', 'false'); });
-      document.getElementById('pf-contact').reset();
-      go(1, true);
     }
   });
 
@@ -746,7 +732,7 @@ try { pgInit(); } catch (e) { }
       submitBtn.disabled = false;
       submitBtn.textContent = 'Get my free audit';
       track(fit);
-      go(fit ? 6 : 7, true);
+      go(6, true);
     }).catch(function () {
       state.sending = false;
       submitBtn.disabled = false;
