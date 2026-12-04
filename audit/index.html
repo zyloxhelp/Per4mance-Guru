@@ -689,7 +689,7 @@ try { pgInit(); } catch (e) { }
   function track(fit) {
     try {
       if (window.dataLayer) window.dataLayer.push({ event: fit ? 'lead_qualified' : 'lead_not_qualified' });
-      if (window.fbq) { if (fit) window.fbq('track', 'Lead'); else window.fbq('trackCustom', 'LeadNotQualified'); }
+      if (window.fbq) { window.fbq('track', 'Lead'); window.fbq('trackCustom', fit ? 'QualifiedLead' : 'LeadNotQualified'); }
       if (window.gtag && fit) window.gtag('event', 'generate_lead');
     } catch (x) { }
   }
