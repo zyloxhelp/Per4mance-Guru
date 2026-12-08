@@ -31,14 +31,16 @@ a[href="#apply"]:hover{box-shadow:0 10px 24px rgba(244,116,59,.4)}
 @keyframes pghl{from{background-size:0% 100%}to{background-size:100% 100%}}
 #pg-hl{animation:pghl .9s .45s cubic-bezier(.2,.7,.2,1) both}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.rv-init{opacity:1;transform:none}#pg-hl{animation:none}}
+#pf-done:focus{outline:none}
+#pf-submit:focus-visible{outline:2px solid #F4743B;outline-offset:2px}
+#apply input:focus,#apply select:focus{outline:2px solid #F4743B;outline-offset:1px;border-color:#F4743B}
+#apply select{-webkit-appearance:none;appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%230E0E0E' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px!important}
+#apply select:invalid{color:#6B6B6B}
+#apply #pf-submit:hover{box-shadow:0 10px 24px rgba(244,116,59,.4)}
+#apply .pf-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
 </style>
 <style>
 [hidden]{display:none!important}
-.pf-opt{transition:border-color .15s ease,background .15s ease}
-.pf-opt:hover{border-color:#F4743B!important}
-.pf-opt[aria-pressed="true"]{border-color:#F4743B!important;background:#2A1A12!important}
-.pf-opt:focus-visible,.pf-back:focus-visible,#pf-submit:focus-visible,#pf-contact input:focus-visible{outline:2px solid #F4743B;outline-offset:2px}
-.pf-panel:focus{outline:none}
 #pf-submit[disabled]{opacity:.65;cursor:wait}
 </style>
 <!-- Meta Pixel -->
@@ -48,6 +50,14 @@ fbq('init', '1146174461344649');
 fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1146174461344649&ev=PageView&noscript=1" alt=""></noscript>
+<!-- Microsoft Clarity -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zpuh1dsa53");
+</script>
 </head>
 <body>
 <div id="pg-root" style="font-family: Inter, system-ui, sans-serif; color: #0E0E0E; background: #FFFFFF; line-height: 1.5">
@@ -81,67 +91,35 @@ fbq('track', 'PageView');
 </div>
 
 <!-- Qualification form -->
-<div id="apply" style="flex: 1 1 380px; min-width: 0; max-width: 460px; background: #0E0E0E; color: #FFFFFF; border-radius: 16px; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div id="apply" style="flex: 1 1 380px; min-width: 0; max-width: 480px; background: #FFFFFF; color: #0E0E0E; border: 1px solid #E4E2DD; border-top: 6px solid #F4743B; border-radius: 16px; padding: 28px; box-shadow: 0 20px 50px rgba(14,14,14,.14); display: flex; flex-direction: column; gap: 18px">
 <div id="pf-head" style="display: flex; flex-direction: column; gap: 6px">
-<div id="pf-step" style="font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: #F4743B">Step 1 of 5</div>
 <div style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2">Get a free audit of your ad account</div>
-<div style="font-size: 14px; color: #BDBDBD">Five quick steps. Takes about a minute.</div>
+<div style="font-size: 14px; color: #555555">Fill in the details below. Takes about a minute.</div>
 </div>
 
-<div class="pf-panel" data-step="1" tabindex="-1" style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-weight: 600; font-size: 16px">What is your current monthly revenue?</div>
-<button type="button" class="pf-opt" data-field="rev" data-ok="0" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Under ₹5 lakh</button>
-<button type="button" class="pf-opt" data-field="rev" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹5 to 10 lakh</button>
-<button type="button" class="pf-opt" data-field="rev" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹10 to 25 lakh</button>
-<button type="button" class="pf-opt" data-field="rev" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹25 to 50 lakh</button>
-<button type="button" class="pf-opt" data-field="rev" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Over ₹50 lakh</button>
-</div>
-
-<div class="pf-panel" data-step="2" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-weight: 600; font-size: 16px">How much do you spend on ads each month?</div>
-<button type="button" class="pf-opt" data-field="spend" data-ok="0" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹0 to 1 lakh</button>
-<button type="button" class="pf-opt" data-field="spend" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹1 to 2 lakh</button>
-<button type="button" class="pf-opt" data-field="spend" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹2 to 5 lakh</button>
-<button type="button" class="pf-opt" data-field="spend" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">₹5 to 10 lakh</button>
-<button type="button" class="pf-opt" data-field="spend" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Over ₹10 lakh</button>
-<button type="button" class="pf-back" style="min-height: 44px; align-self: flex-start; font: inherit; font-size: 14px; color: #BDBDBD; background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline">Back</button>
-</div>
-
-<div class="pf-panel" data-step="3" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-weight: 600; font-size: 16px">What is the biggest challenge you are facing right now?</div>
-<button type="button" class="pf-opt" data-field="challenge" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Revenue has plateaued</button>
-<button type="button" class="pf-opt" data-field="challenge" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">ROAS drops when I scale spend</button>
-<button type="button" class="pf-opt" data-field="challenge" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Creatives stop working too fast</button>
-<button type="button" class="pf-opt" data-field="challenge" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Acquisition cost keeps rising</button>
-<button type="button" class="pf-opt" data-field="challenge" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Ads and creative sit with different teams</button>
-<button type="button" class="pf-back" style="min-height: 44px; align-self: flex-start; font: inherit; font-size: 14px; color: #BDBDBD; background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline">Back</button>
-</div>
-
-<div class="pf-panel" data-step="4" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 10px">
-<div style="font-weight: 600; font-size: 16px">How soon do you want to start?</div>
-<button type="button" class="pf-opt" data-field="timing" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">As soon as possible</button>
-<button type="button" class="pf-opt" data-field="timing" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Within this month</button>
-<button type="button" class="pf-opt" data-field="timing" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">In the next 1 to 2 months</button>
-<button type="button" class="pf-opt" data-field="timing" data-ok="1" aria-pressed="false" style="min-height: 48px; padding: 0 16px; text-align: left; font: inherit; font-size: 16px; font-weight: 500; color: #FFFFFF; background: #1E1E1E; border: 1px solid #4A4A4A; border-radius: 8px; cursor: pointer">Just exploring for now</button>
-<button type="button" class="pf-back" style="min-height: 44px; align-self: flex-start; font: inherit; font-size: 14px; color: #BDBDBD; background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline">Back</button>
-</div>
-
-<div class="pf-panel" data-step="5" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 14px">
 <form id="pf-contact" novalidate style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-name" style="font-size: 14px; font-weight: 600">Your name</label><input id="f-name" name="f-name" type="text" autocomplete="name" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #4A4A4A; background: #FFFFFF; color: #0E0E0E"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-site" style="font-size: 14px; font-weight: 600">Brand website</label><input id="f-site" name="f-site" type="url" placeholder="yourbrand.com" autocomplete="url" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #4A4A4A; background: #FFFFFF; color: #0E0E0E"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-phone" style="font-size: 14px; font-weight: 600">WhatsApp number</label><input id="f-phone" name="f-phone" type="tel" autocomplete="tel" inputmode="tel" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #4A4A4A; background: #FFFFFF; color: #0E0E0E"></div>
-<div style="display: flex; flex-direction: column; gap: 6px"><label for="f-email" style="font-size: 14px; font-weight: 600">Work email</label><input id="f-email" name="f-email" type="email" autocomplete="email" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #4A4A4A; background: #FFFFFF; color: #0E0E0E"></div>
+<div class="pf-grid">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-name" style="font-size: 14px; font-weight: 600; color: #0E0E0E">Your name</label><input id="f-name" name="f-name" type="text" autocomplete="name" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box"></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-phone" style="font-size: 14px; font-weight: 600; color: #0E0E0E">WhatsApp number</label><input id="f-phone" name="f-phone" type="tel" autocomplete="tel" inputmode="tel" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box"></div>
+</div>
+<div class="pf-grid">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-email" style="font-size: 14px; font-weight: 600; color: #0E0E0E">Work email</label><input id="f-email" name="f-email" type="email" autocomplete="email" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box"></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-site" style="font-size: 14px; font-weight: 600; color: #0E0E0E">Brand website</label><input id="f-site" name="f-site" type="url" placeholder="yourbrand.com" autocomplete="url" style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box"></div>
+</div>
+<div class="pf-grid">
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-rev" style="font-size: 14px; font-weight: 600; color: #0E0E0E">Monthly revenue</label><select id="f-rev" name="f-rev" required style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box; cursor: pointer"><option value="" disabled selected>Select revenue</option><option value="Under ₹5 lakh" data-ok="0">Under ₹5 lakh</option><option value="₹5 to 10 lakh" data-ok="1">₹5 to 10 lakh</option><option value="₹10 to 25 lakh" data-ok="1">₹10 to 25 lakh</option><option value="₹25 to 50 lakh" data-ok="1">₹25 to 50 lakh</option><option value="Over ₹50 lakh" data-ok="1">Over ₹50 lakh</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-spend" style="font-size: 14px; font-weight: 600; color: #0E0E0E">Monthly ad spend</label><select id="f-spend" name="f-spend" required style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box; cursor: pointer"><option value="" disabled selected>Select ad spend</option><option value="₹0 to 1 lakh" data-ok="0">₹0 to 1 lakh</option><option value="₹1 to 2 lakh" data-ok="1">₹1 to 2 lakh</option><option value="₹2 to 5 lakh" data-ok="1">₹2 to 5 lakh</option><option value="₹5 to 10 lakh" data-ok="1">₹5 to 10 lakh</option><option value="Over ₹10 lakh" data-ok="1">Over ₹10 lakh</option></select></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-challenge" style="font-size: 14px; font-weight: 600; color: #0E0E0E">Biggest challenge right now</label><select id="f-challenge" name="f-challenge" required style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box; cursor: pointer"><option value="" disabled selected>Select your biggest challenge</option><option value="Revenue has plateaued" data-ok="1">Revenue has plateaued</option><option value="ROAS drops when I scale spend" data-ok="1">ROAS drops when I scale spend</option><option value="Creatives stop working too fast" data-ok="1">Creatives stop working too fast</option><option value="Acquisition cost keeps rising" data-ok="1">Acquisition cost keeps rising</option><option value="Ads and creative sit with different teams" data-ok="1">Ads and creative sit with different teams</option></select></div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0"><label for="f-timing" style="font-size: 14px; font-weight: 600; color: #0E0E0E">How soon do you want to start?</label><select id="f-timing" name="f-timing" required style="min-height: 46px; padding: 0 14px; font: inherit; font-size: 16px; border-radius: 8px; border: 1px solid #C9C6BF; background-color: #FFFFFF; color: #0E0E0E; width: 100%; box-sizing: border-box; cursor: pointer"><option value="" disabled selected>Select timing</option><option value="As soon as possible" data-ok="1">As soon as possible</option><option value="Within this month" data-ok="1">Within this month</option><option value="In the next 1 to 2 months" data-ok="1">In the next 1 to 2 months</option><option value="Just exploring for now" data-ok="1">Just exploring for now</option></select></div>
 <input type="text" id="pf-hp" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0">
-<div id="pf-error" role="alert" style="display: none; font-size: 14px; color: #FFB4A2"></div>
+<div id="pf-error" role="alert" style="display: none; font-size: 14px; color: #B3261E; font-weight: 600"></div>
 <button type="submit" id="pf-submit" style="min-height: 52px; font: inherit; font-size: 17px; font-weight: 700; color: #0E0E0E; background: #F4743B; border: none; border-radius: 8px; cursor: pointer">Get my free audit</button>
 </form>
-<button type="button" class="pf-back" style="min-height: 44px; align-self: flex-start; font: inherit; font-size: 14px; color: #BDBDBD; background: none; border: none; padding: 0; cursor: pointer; text-decoration: underline">Back</button>
-</div>
 
-<div class="pf-panel" data-step="6" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 16px">
+<div id="pf-done" tabindex="-1" hidden style="display: flex; flex-direction: column; gap: 12px; padding: 12px 0">
 <div style="font-family: Montserrat, sans-serif; font-weight: 800; font-size: 24px; line-height: 1.2">Thanks, we have your details</div>
-<div style="font-size: 15px; color: #BDBDBD">Our team will contact you shortly.</div>
+<div style="font-size: 15px; color: #555555">Our team will contact you shortly.</div>
 </div>
 </div>
 </div>
@@ -418,7 +396,7 @@ fbq('track', 'PageView');
 <div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 36px">
 <h2 style="margin: 0; font-family: Montserrat, sans-serif; font-weight: 800; font-size: clamp(28px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -0.01em">How it works</h2>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 230px; background: #FFFFFF; border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: Montserrat, sans-serif; font-weight: 900; font-size: 30px; color: #B8420F">1</div><div style="font-weight: 700; font-size: 18px">Apply</div><div style="font-size: 15px; color: #3D3D3D">Five quick steps on your revenue, ad spend and goals. About a minute.</div></div>
+<div style="flex: 1 1 230px; background: #FFFFFF; border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: Montserrat, sans-serif; font-weight: 900; font-size: 30px; color: #B8420F">1</div><div style="font-weight: 700; font-size: 18px">Apply</div><div style="font-size: 15px; color: #3D3D3D">Fill in a short form with your revenue, ad spend and goals. About a minute.</div></div>
 <div style="flex: 1 1 230px; background: #FFFFFF; border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: Montserrat, sans-serif; font-weight: 900; font-size: 30px; color: #B8420F">2</div><div style="font-weight: 700; font-size: 18px">Free ad account audit</div><div style="font-size: 15px; color: #3D3D3D">We review your account structure, creatives and funnel, then walk you through what we'd change.</div></div>
 <div style="flex: 1 1 230px; background: #FFFFFF; border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: Montserrat, sans-serif; font-weight: 900; font-size: 30px; color: #B8420F">3</div><div style="font-weight: 700; font-size: 18px">Growth plan</div><div style="font-size: 15px; color: #3D3D3D">Targets, budget split and a creative roadmap built around your numbers.</div></div>
 <div style="flex: 1 1 230px; background: #FFFFFF; border-radius: 14px; padding: 26px; display: flex; flex-direction: column; gap: 10px"><div style="font-family: Montserrat, sans-serif; font-weight: 900; font-size: 30px; color: #B8420F">4</div><div style="font-weight: 700; font-size: 18px">Launch and weekly reviews</div><div style="font-size: 15px; color: #3D3D3D">A dedicated team on your account, with a review call every week.</div></div>
@@ -649,42 +627,14 @@ try { pgInit(); } catch (e) { }
 
   var apply = document.getElementById('apply');
   if (!apply) return;
-  var panels = Array.prototype.slice.call(apply.querySelectorAll('.pf-panel'));
+  var form = document.getElementById('pf-contact');
   var head = document.getElementById('pf-head');
-  var stepLabel = document.getElementById('pf-step');
+  var done = document.getElementById('pf-done');
   var err = document.getElementById('pf-error');
   var submitBtn = document.getElementById('pf-submit');
-  var state = { step: 1, rev: '', spend: '', challenge: '', timing: '', revOk: false, spendOk: false, sending: false };
+  var sending = false;
 
-  function panel(n) {
-    return panels.filter(function (p) { return Number(p.getAttribute('data-step')) === n; })[0];
-  }
-  function go(n, focus) {
-    state.step = n;
-    panels.forEach(function (p) { p.hidden = Number(p.getAttribute('data-step')) !== n; });
-    head.hidden = n > 5;
-    stepLabel.textContent = 'Step ' + Math.min(n, 5) + ' of 5';
-    err.style.display = 'none';
-    if (focus && panel(n)) panel(n).focus({ preventScroll: true });
-  }
   function showErr(msg) { err.textContent = msg; err.style.display = 'block'; }
-
-  apply.addEventListener('click', function (e) {
-    var t = e.target.closest ? e.target.closest('button') : null;
-    if (!t) return;
-    if (t.classList.contains('pf-opt')) {
-      var f = t.getAttribute('data-field');
-      state[f] = t.textContent;
-      if (f === 'rev') state.revOk = t.getAttribute('data-ok') === '1';
-      if (f === 'spend') state.spendOk = t.getAttribute('data-ok') === '1';
-      Array.prototype.forEach.call(t.parentNode.querySelectorAll('.pf-opt'), function (b) {
-        b.setAttribute('aria-pressed', b === t ? 'true' : 'false');
-      });
-      go(state.step + 1, true);
-    } else if (t.classList.contains('pf-back')) {
-      go(Math.max(1, state.step - 1), true);
-    }
-  });
 
   function track(fit) {
     try {
@@ -694,30 +644,42 @@ try { pgInit(); } catch (e) { }
     } catch (x) { }
   }
 
-  document.getElementById('pf-contact').addEventListener('submit', function (e) {
+  function pick(id) {
+    var s = document.getElementById(id);
+    var o = s.options[s.selectedIndex];
+    return { value: s.value, ok: !!(o && o.getAttribute('data-ok') === '1'), el: s };
+  }
+
+  form.addEventListener('submit', function (e) {
     e.preventDefault();
-    if (state.sending) return;
+    if (sending) return;
     var v = function (id) { return (document.getElementById(id).value || '').trim(); };
     var name = v('f-name'), site = v('f-site'), phone = v('f-phone'), email = v('f-email');
-    var msg = '';
-    if (!name) msg = 'Please enter your name.';
-    else if (site.indexOf('.') < 1) msg = 'Please enter your brand website, like yourbrand.com.';
-    else if (phone.replace(/\D/g, '').length < 10) msg = 'Please enter a WhatsApp number with at least 10 digits.';
-    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) msg = 'Please enter a valid work email.';
-    if (msg) { showErr(msg); return; }
+    var rev = pick('f-rev'), spend = pick('f-spend'), challenge = pick('f-challenge'), timing = pick('f-timing');
+    var msg = '', focusEl = null;
+    if (!name) { msg = 'Please enter your name.'; focusEl = document.getElementById('f-name'); }
+    else if (phone.replace(/\D/g, '').length < 10) { msg = 'Please enter a WhatsApp number with at least 10 digits.'; focusEl = document.getElementById('f-phone'); }
+    else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg = 'Please enter a valid work email.'; focusEl = document.getElementById('f-email'); }
+    else if (site.indexOf('.') < 1) { msg = 'Please enter your brand website, like yourbrand.com.'; focusEl = document.getElementById('f-site'); }
+    else if (!rev.value) { msg = 'Please select your monthly revenue.'; focusEl = rev.el; }
+    else if (!spend.value) { msg = 'Please select your monthly ad spend.'; focusEl = spend.el; }
+    else if (!challenge.value) { msg = 'Please select your biggest challenge.'; focusEl = challenge.el; }
+    else if (!timing.value) { msg = 'Please select how soon you want to start.'; focusEl = timing.el; }
+    if (msg) { showErr(msg); if (focusEl) focusEl.focus(); return; }
+    err.style.display = 'none';
 
-    var fit = state.revOk && state.spendOk;
+    var fit = rev.ok && spend.ok;
     var q = new URLSearchParams(window.location.search);
     var payload = new URLSearchParams({
       name: name, website: site, phone: phone, email: email,
-      revenue: state.rev, spend: state.spend, challenge: state.challenge, timing: state.timing,
+      revenue: rev.value, spend: spend.value, challenge: challenge.value, timing: timing.value,
       fit: fit ? 'Qualified' : 'Not yet',
       page_url: window.location.href.split('#')[0],
       utm_source: q.get('utm_source') || '', utm_medium: q.get('utm_medium') || '', utm_campaign: q.get('utm_campaign') || '',
       hp: document.getElementById('pf-hp').value
     });
 
-    state.sending = true;
+    sending = true;
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending...';
     fetch(ENDPOINT, {
@@ -728,20 +690,21 @@ try { pgInit(); } catch (e) { }
       keepalive: true
     }).then(function (res) {
       if (res.type !== 'opaque' && !res.ok) throw new Error('http ' + res.status);
-      state.sending = false;
+      sending = false;
       submitBtn.disabled = false;
       submitBtn.textContent = 'Get my free audit';
       track(fit);
-      go(6, true);
+      form.hidden = true;
+      head.hidden = true;
+      done.hidden = false;
+      done.focus({ preventScroll: true });
     }).catch(function () {
-      state.sending = false;
+      sending = false;
       submitBtn.disabled = false;
       submitBtn.textContent = 'Get my free audit';
       showErr('We could not send your details. Please check your connection and try again.');
     });
   });
-
-  go(1, false);
 })();
 </script>
 </body>
