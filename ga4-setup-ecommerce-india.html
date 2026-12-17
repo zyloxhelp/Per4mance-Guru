@@ -3,11 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>GA4 Setup for Indian E-commerce 2026 | Per4mance Guru</title>
-<meta name="description" content="GA4 setup guide for Indian e-commerce — fix purchase tracking, cross-domain issues, and attribution errors. Step-by-step for Shopify and WooCommerce stores.">
+<title>GA4 Setup for Indian E-commerce Stores | Per4mance Guru</title>
+<meta name="description" content="GA4 setup for Indian e-commerce: key events to send, purchase event parameters, checkout and payment gateway gaps, and why ad platform numbers differ.">
 <link rel="canonical" href="https://per4mance.guru/ga4-setup-ecommerce-india.html">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"GA4 Setup for Indian E-commerce: The Complete 2026 Guide","description":"Getting GA4 right for Indian e-commerce is more complex than most guides suggest. Here's the complete setup, including Razorpay, Shiprocket, and Meta attribution.","datePublished": "2025-12-28","publisher":{"@type":"Organization","name":"Per4mance Guru","url":"https://per4mance.guru"},"author":{"@type":"Organization","name":"Per4mance Guru"}}
+{"@context":"https://schema.org","@type":"Article","headline":"GA4 Setup for Indian E-commerce: A Practical Guide","description":"GA4 setup for Indian e-commerce: key events to send, purchase event parameters, checkout and payment gateway gaps, and why ad platform numbers differ.","datePublished":"2025-12-28","dateModified":"2026-12-17","mainEntityOfPage":"https://per4mance.guru/ga4-setup-ecommerce-india.html","author":{"@type":"Person","name":"Mohit","worksFor":{"@type":"Organization","name":"Per4mance Guru","url":"https://per4mance.guru"}},"publisher":{"@type":"Organization","name":"Per4mance Guru","url":"https://per4mance.guru"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which GA4 events should an e-commerce site send?","acceptedAnswer":{"@type":"Answer","text":"Google\u0027s recommended events page lists online-sales events including view_item, add_to_cart, begin_checkout, add_payment_info, add_shipping_info, purchase and refund. They are not sent automatically."}},{"@type":"Question","name":"Why does my GA4 purchase count not match my store?","acceptedAnswer":{"@type":"Answer","text":"Common reasons are missing or duplicate purchase events, broken tracking at payment redirects and consent or ad-blocker effects. Compare against your store or payment dashboard and test a real order."}},{"@type":"Question","name":"Why do Meta and GA4 report different conversions?","acceptedAnswer":{"@type":"Answer","text":"Platforms use different attribution rules and windows and see different data, so differences are normal. Pick a source for each decision and compare trends."}}]}
 </script>
 <style>
 :root{--coral:#E8543A;--coral-l:#FF6B52;--cream:#F5EDE3;--black:#0A0A0A;--bs:#1A1A1A;--bc:#141414;--gray:#6B6B6B;--white:#fff;--f:'Calibri','Trebuchet MS',sans-serif;}
@@ -75,17 +78,20 @@ footer a{color:var(--coral);text-decoration:none;font-size:.78rem;}
   .blog-hero-img { height: 220px; border-radius: 8px; margin-bottom: 1.5rem; }
 }
 
-</style>
+
+.direct-answer{background:rgba(232,84,58,.08);border-left:4px solid #E8543A;padding:1rem 1.25rem;margin:0 0 2rem;border-radius:0 8px 8px 0;line-height:1.7}
+.faq-sec{margin-top:2.5rem}.faq-sec h3{margin:1.25rem 0 .35rem;font-size:1.05rem}.faq-sec p{margin:0 0 .5rem}
+.author-box{margin-top:2.5rem;padding:1rem 1.25rem;border:1px solid rgba(128,128,128,.3);border-radius:8px;font-size:.95rem;line-height:1.6}</style>
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://per4mance.guru/ga4-setup-ecommerce-india.html">
-<meta property="og:title" content="GA4 Setup for Indian E-commerce: The Complete 2026 Guide | Per4mance Guru Blog">
-<meta property="og:description" content="Getting GA4 right for Indian e-commerce is more complex than most guides suggest. Here's the complete setup, including Razorpay, Shiprocket, and Meta attri">
+<meta property="og:title" content="GA4 Setup for Indian E-commerce: A Practical Guide | Per4mance Guru Blog">
+<meta property="og:description" content="GA4 setup for Indian e-commerce: key events to send, purchase event parameters, checkout and payment gateway gaps, and why ad platform numbers differ.">
 <meta property="og:image" content="https://per4mance.guru/assets/per4mance-guru.png">
 <meta property="og:locale" content="en_IN">
 <meta property="og:site_name" content="Per4mance Guru">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="GA4 Setup for Indian E-commerce: The Complete 2026 Guide | Per4mance Guru Blog">
-<meta name="twitter:description" content="Getting GA4 right for Indian e-commerce is more complex than most guides suggest. Here's the complete setup, including Razorpay, Shiprocket, and Meta attri">
+<meta name="twitter:title" content="GA4 Setup for Indian E-commerce: A Practical Guide | Per4mance Guru Blog">
+<meta name="twitter:description" content="GA4 setup for Indian e-commerce: key events to send, purchase event parameters, checkout and payment gateway gaps, and why ad platform numbers differ.">
 </head>
 <body>
 <nav id="snav">
@@ -112,13 +118,14 @@ footer a{color:var(--coral);text-decoration:none;font-size:.78rem;}
 <div class="article-hero">
   <a href="/blog.html" class="back-link">← Back to Blog</a>
   <div class="art-cat">Analytics</div>
-  <h1 class="art-title">GA4 Setup for Indian E-commerce: The Complete 2026 Guide</h1>
+  <h1 class="art-title">GA4 Setup for Indian E-commerce: A Practical Guide</h1>
   <div class="art-meta">
     <span>📅 December 28, 2025</span>
-    <span>⏱️ 11 min read</span>
-    <span>✍️ Per4mance Guru</span>
+    <span>⏱️ 3 min read</span>
+    <span>✍️ Mohit, Per4mance Guru</span>
+    <span>🔄 Last reviewed: 17 December 2026</span>
   </div>
-  <div class="art-excerpt">Getting GA4 right for Indian e-commerce is more complex than most guides suggest. Here's the complete setup, including Razorpay, Shiprocket, and Meta attribution.</div>
+  <div class="art-excerpt">Which GA4 e-commerce events to send, what a complete purchase event needs, and how to deal with payment gateway gaps and mismatched numbers.</div>
 </div>
 
   <!-- Hero Image -->
@@ -131,39 +138,50 @@ footer a{color:var(--coral);text-decoration:none;font-size:.78rem;}
   >
 
 <div class="article-body">
-  
-<h2>Why GA4 Setup Is More Complex Than You Think</h2>
-<p>Google Analytics 4 is fundamentally different from Universal Analytics, and the transition has been challenging for many Indian e-commerce brands. The event-based data model, the changed attribution logic, and the integration requirements with Indian payment gateways like Razorpay and Cashfree have created setup challenges that most generic GA4 guides don't address.</p>
+<div class="direct-answer"><strong>Short answer:</strong> For an e-commerce store, GA4 needs the recommended online-sales events (such as view_item, add_to_cart, begin_checkout and purchase) sent with the right parameters. Check that purchases fire once, after payment succeeds, with transaction ID, value, currency and items. Then expect ad platforms and GA4 to report different numbers.</div>
 
-<h2>The Foundation: Correct Event Tracking</h2>
-<p>GA4's e-commerce tracking is built on a specific event structure. The critical events for Indian e-commerce are: view_item, add_to_cart, begin_checkout, add_payment_info, and purchase. Each must fire with the correct parameters — currency set to INR, value in rupees, item_id matching your product catalogue — for GA4 to report accurately.</p>
+<h2>Which GA4 events matter for e-commerce?</h2>
+<p>Google's <a href="https://support.google.com/analytics/answer/9267735" target="_blank" rel="noopener">recommended events</a> page groups events by business type. For online sales it lists events including add_to_cart, begin_checkout, add_payment_info, add_shipping_info, purchase, refund, view_item and view_cart. These are not collected automatically; you or your platform need to send them.</p>
+<p>Google's <a href="https://developers.google.com/analytics/devguides/collection/ga4/ecommerce" target="_blank" rel="noopener">ecommerce measurement guide</a> explains each event and its parameters. For example, each item only requires item_id or item_name, though providing both is recommended.</p>
 
-<h2>Razorpay and GA4: The Integration Challenge</h2>
-<p>Razorpay's payment flow takes users off your website and back, which breaks GA4's session tracking. The solution requires implementing a proper thank you page with the purchase event firing on return from Razorpay, using Razorpay's webhooks to confirm successful payments before firing the purchase event, and setting the session timeout in GA4 appropriately to handle the Razorpay redirect.</p>
+<h2>What should a complete purchase event include?</h2>
+<ul>
+<li>A transaction ID, so the same order is not counted twice.</li>
+<li>Value and currency (INR for most Indian stores).</li>
+<li>The list of items with IDs matching your catalogue.</li>
+<li>Optional but useful: tax, shipping and coupon.</li>
+</ul>
+<p>If any of these is missing, revenue reports and ROAS calculations become unreliable. Shopify, WooCommerce and custom stores each need to be checked separately, because default integrations do not always send every parameter.</p>
 
-<h2>Cross-Domain Tracking for Indian E-commerce</h2>
-<p>Many Indian e-commerce brands use separate domains for their main website, payment pages, and fulfilment portals. GA4 requires explicit cross-domain tracking configuration to maintain session continuity across these domains. Without it, every checkout becomes a new session and your conversion data is severely understated.</p>
+<h2>What about Razorpay and other payment gateways?</h2>
+<p>If customers leave your site to pay and return afterwards, tracking can break at the redirect. Check that the purchase event fires on the confirmation page after a successful payment, not when checkout starts, and that it fires only once. If checkout or payment pages sit on a different domain, review Google's documentation on cross-domain measurement so sessions are not split. We have not tested individual gateways in this article, so test your own flow with a real small order.</p>
 
-<h2>Attribution in the Age of Meta's 7-Day Window</h2>
-<p>One of the most confusing aspects of analytics for Indian e-commerce brands is the discrepancy between Meta's reported conversions and GA4's reported conversions. Meta uses a 7-day click, 1-day view attribution window by default. GA4 uses last-click attribution. For brands spending significant budget on Meta, this creates systematic underreporting in GA4 and overreporting in Meta — understanding this gap is essential for accurate budget decisions.</p>
+<h2>Why do GA4 and ad platform numbers differ?</h2>
+<p>Each platform counts conversions using its own attribution rules and time windows, and can only see what it tracks. It is normal for Meta, Google Ads and GA4 to report different purchase counts. Decide which source you trust for each decision (for example, store or order data for revenue, ad platforms for optimisation) and compare trends, not single days. Sending server-side events can also help ad platforms; Meta describes this in its <a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api" target="_blank" rel="noopener">Conversions API documentation</a>.</p>
 
-  
-  
-<h2>Common GA4 Mistakes Indian E-commerce Businesses Make</h2>
-<p>The most frequent GA4 implementation error is incomplete purchase event tracking. Revenue attribution requires a properly structured purchase event including: transaction ID, revenue value, item list details, and currency. When any of these parameters are missing, GA4 reports partial revenue data that makes ROAS calculations across advertising channels unreliable. Indian e-commerce sites built on Shopify, WooCommerce, or custom platforms all have different implementation requirements — and default GA4 integrations frequently omit critical parameters.</p>
-<p>Cross-domain tracking is another common failure for Indian e-commerce businesses using separate checkout domains or payment gateways. If a user lands on your main domain, proceeds to a third-party checkout, and completes a purchase, GA4 by default treats this as two separate sessions and fails to attribute the purchase to the original traffic source. Without cross-domain tracking, your traffic source attribution is systematically broken.</p>
-<h2>The GA4 Reports That Actually Matter</h2>
-<p>The Purchase Journey report under Monetization shows where users drop out of the funnel. For Indian e-commerce, the most common drop-off points are the cart stage (shipping cost revelation), checkout initiation (mandatory account creation), and the payment stage (payment method limitations). The User Acquisition report filtered by First user medium gives accurate attribution of which channels drive new customers — critical for Indian brands running both paid and organic channels.</p>
-<p>Per4mance Guru implements and audits GA4 and conversion tracking for Indian e-commerce brands. <a href='https://per4mance.guru/contact.html'>Book a free tracking audit</a> to assess whether your GA4 setup is giving you reliable data.</p>
+<h2>How do you test your setup?</h2>
+<ol>
+<li>Use GA4's real-time and debug views while you place a test order.</li>
+<li>Confirm each event fires once with the expected parameters.</li>
+<li>Compare GA4 purchases and revenue with your store or payment dashboard over a few days.</li>
+<li>Investigate gaps before you scale ad spend. Our guide on <a href="/meta-ads-budget-scaling-india.html">scaling Meta budgets</a> assumes tracking is sound.</li>
+</ol>
 
+<h2>Which custom events are worth adding?</h2>
+<p>Beyond the standard events, you might track things specific to your store, such as size-guide views, pincode checks or coupon attempts. Add them only if you will use the data. For help, see our <a href="/services.html#analytics">analytics service</a>.</p>
 
-<h2>GA4 Custom Events Every Indian E-commerce Site Should Track</h2>
-<p>Beyond the standard e-commerce events, several custom events provide disproportionately useful insight for Indian e-commerce businesses. Tracking size guide views (for fashion), EMI calculator interactions (for higher-ticket categories), pincode serviceability checks (critical for logistics decisions), and coupon code application attempts (revealing price sensitivity) gives you data that generic implementations do not capture. Each of these events can be configured through Google Tag Manager without developer involvement once GA4 is properly set up.</p>
-<p>For Indian payment gateway integrations — Razorpay, PayU, CCAvenue — ensuring conversion events fire correctly after payment completion (not just checkout initiation) is critical. Many Indian e-commerce sites have a conversion tracking gap at the payment gateway redirect step where sessions break and purchases go unattributed. This is fixable through cross-domain tracking configuration and server-side events via the Conversions API. Per4mance Guru audits and fixes conversion tracking for Indian e-commerce brands. <a href="https://per4mance.guru/contact.html">Book a free tracking audit</a>.</p>
-
-<div class="article-cta">
-    <h3>Want Results Like This for Your Business?</h3>
-    <p>Book a free 30-minute strategy session with our team. We'll audit your current marketing and show you exactly where the opportunities are.</p>
+<div class="faq-sec"><h2>Frequently asked questions</h2>
+<h3>Which GA4 events should an e-commerce site send?</h3>
+<p>Google's recommended events page lists online-sales events including view_item, add_to_cart, begin_checkout, add_payment_info, add_shipping_info, purchase and refund. They are not sent automatically.</p>
+<h3>Why does my GA4 purchase count not match my store?</h3>
+<p>Common reasons are missing or duplicate purchase events, broken tracking at payment redirects and consent or ad-blocker effects. Compare against your store or payment dashboard and test a real order.</p>
+<h3>Why do Meta and GA4 report different conversions?</h3>
+<p>Platforms use different attribution rules and windows and see different data, so differences are normal. Pick a source for each decision and compare trends.</p>
+</div>
+<div class="author-box"><strong>About the author:</strong> Mohit, Per4mance Guru. Last reviewed 17 December 2026. <!-- CONFIRM: add Mohit's role and a one-line bio. --></div>
+  <div class="article-cta">
+    <h3>Want a second opinion on your tracking setup?</h3>
+    <p>Book a free strategy session and we will review your current setup and talk through where it could improve.</p>
     <a href="https://api.leadconnectorhq.com/widget/booking/NAeu7pP8iCHJOsgvcZVv" target="_blank">Book Free Strategy Session →</a>
   </div>
 </div>
