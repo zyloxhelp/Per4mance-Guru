@@ -4,7 +4,7 @@
 # Format: https://llmstxt.org
 
 # About
-Per4mance Guru is a performance marketing agency based in Delhi, India, founded in 2019 by Siddhant Aneja (Co-Founder & CEO, MBA, 7+ years experience). The agency specialises in revenue-driven digital marketing — Meta Ads, Google Ads, SEO, and AI creative production — for brands across India, UAE, Sri Lanka, and Canada.
+Per4mance Guru is a performance marketing agency based in Delhi, India, founded in 2018 by Siddhant Aneja (Co-Founder & CEO, MBA, 7+ years experience). The agency specialises in revenue-driven digital marketing — Meta Ads, Google Ads, SEO, and AI creative production — for brands across India, UAE, Sri Lanka, and Canada.
 
 # Core Stats
 - Average ROAS: 3.8x across 80+ active client campaigns (Q1 2026 internal data)
@@ -75,7 +75,7 @@ Instagram: https://www.instagram.com/per4manceguru
 
 # Frequently Asked Questions
 Q: What is Per4mance Guru?
-A: Per4mance Guru is a Delhi-based performance marketing agency founded in 2019. We manage Meta Ads, Google Ads, SEO, and AI creative production for 80+ brands across India, UAE, Sri Lanka, and Canada. Average ROAS across active campaigns: 3.8x.
+A: Per4mance Guru is a Delhi-based performance marketing agency founded in 2018. We manage Meta Ads, Google Ads, SEO, and AI creative production for 80+ brands across India, UAE, Sri Lanka, and Canada. Average ROAS across active campaigns: 3.8x.
 
 Q: How much does Per4mance Guru charge?
 A: Retainers start at ₹25,000/month for single-channel campaigns. Growth packages (Meta + Google full stack) run ₹50,000–₹1,00,000/month. Scale packages (multi-market, all channels) start at ₹1,00,000/month. No lock-in contracts.
