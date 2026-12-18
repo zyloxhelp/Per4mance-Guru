@@ -175,7 +175,7 @@ nav#sitenav{
 }
 nav#sitenav.scrolled{padding:0.85rem 4rem;background:rgba(10,10,10,0.98)}
 .nav-logo{display:flex;align-items:center;gap:.75rem;text-decoration:none}
-.nav-logo img{width:auto !important;height:40px !important;max-width:170px !important;object-fit:contain;}
+.nav-logo img{width:auto !important;height:40px !important;max-width:170px !important;object-fit:contain;background:#fff;border-radius:8px;}
 .nav-brand{font-family:var(--font-display);font-size:1.05rem;font-weight:700;color:#fff;letter-spacing:-.02em}
 .nav-brand span{color:#E8543A}
 .nav-links{display:flex;gap:2.5rem;list-style:none;margin:0;padding:0;align-items:center}
@@ -1090,7 +1090,7 @@ gtag('config', 'G-XXXXXXXXXX', { // ← Replace with actual GA4 ID
 })();
 </script>
 
-<link rel="icon" href="/assets/logo-pg-icon.png" type="image/png">
+<link rel="icon" href="/assets/logo-icon-512.png" type="image/png">
 </head>
 <body>
 <!-- GTM noscript fallback -->
@@ -1122,7 +1122,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- ═══ NAV ═══ -->
 <nav id="sitenav">
   <a href="https://per4mance.guru/" class="nav-logo">
-    <img src="/assets/logo-pg-full.png" alt="Per4mance Guru" width="160" height="40">
+    <img src="/assets/logo-nav-160.png" srcset="/assets/logo-nav-160.png 1x, /assets/logo-nav-480.png 3x" alt="Per4mance Guru" width="160" height="40">
     <span class="nav-brand">Per4mance <span>Guru</span></span>
   </a>
   <ul class="nav-links" id="navLinks">
