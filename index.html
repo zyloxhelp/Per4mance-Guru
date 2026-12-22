@@ -1409,8 +1409,7 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
 <div id="pg-preloader" aria-hidden="true">
   <div class="pgl-bg-glow"></div>
   <div class="pgl-inner">
-    <div class="pgl-logo">Per<span>4</span>mance Guru</div>
-    <div class="pgl-tagline">Performance Marketing Agency</div>
+    <img class="pgl-logo" src="/assets/logo-nav-480.png" alt="Per4mance Guru" width="240" height="60">
     <div class="pgl-track">
       <div class="pgl-scan"></div>
     </div>
@@ -1430,7 +1429,7 @@ body.pgl-loading {
   position: fixed;
   inset: 0;
   z-index: 9999999;
-  background: #000000;
+  background: #f5ede3; /* same cream as the navbar so the dark logo is visible */
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1474,14 +1473,11 @@ body.pgl-loading {
 
 /* 6. Brand logo text */
 .pgl-logo {
-  font-family: 'Trebuchet MS', 'Calibri', Arial, sans-serif;
-  font-size: clamp(1.75rem, 5vw, 2.9rem);
-  font-weight: 700;
-  color: #ffffff;
-  letter-spacing: 0.04em;
-  line-height: 1;
+  display: block;
+  width: clamp(150px, 22vw, 240px);
+  height: auto;
   animation: pglLogoBreath 3.2s ease-in-out infinite;
-  will-change: letter-spacing, text-shadow, opacity;
+  will-change: transform, opacity;
 }
 
 .pgl-logo span {
@@ -1490,17 +1486,12 @@ body.pgl-loading {
 
 @keyframes pglLogoBreath {
   0%, 100% {
-    letter-spacing: 0.04em;
-    opacity: 0.88;
-    text-shadow: none;
+    opacity: 0.9;
+    transform: scale(1);
   }
   50% {
-    letter-spacing: 0.09em;
     opacity: 1;
-    text-shadow:
-      0 0 30px rgba(232,84,58,0.3),
-      0 0 70px rgba(232,84,58,0.12),
-      0 0 120px rgba(232,84,58,0.06);
+    transform: scale(1.04);
   }
 }
 
@@ -1525,8 +1516,8 @@ body.pgl-loading {
   position: relative;
   width: clamp(140px, 20vw, 200px);
   height: 1px;
-  background: rgba(232,84,58,0.12);
-  margin-top: 0.6rem;
+  background: rgba(232,84,58,0.22);
+  margin-top: 0.9rem;
   overflow: hidden;
   border-radius: 1px;
 }
