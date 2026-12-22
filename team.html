@@ -178,7 +178,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:ce
 .dept-header{display:flex;align-items:center;gap:1.5rem;margin-bottom:2rem;padding-bottom:1.25rem;border-bottom:1px solid var(--border);}
 .dept-icon{font-size:1.5rem;}
 .dept-name{font-size:1.2rem;font-weight:800;color:var(--white);letter-spacing:-0.02em;}
-.dept-count{font-size:0.78rem;color:rgba(255,255,255,0.25);margin-left:auto;}
+.dept-count{font-size:0.78rem;color:rgba(255,255,255,0.25);margin-left:auto;white-space:nowrap;flex-shrink:0;}
 
 .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem;}
 
@@ -644,8 +644,8 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
 .tm[data-member="janvi"]{--s:1.2;}
 .tm[data-member="ankush"]{--s:1;}
 .tm[data-member="nitin"]{--s:1;}
-.tm[data-member="mohit"]{--s:1.55;}
-.tm[data-member="kartik-sharma"]{--s:1.3;}
+.tm[data-member="mohit"]{--s:1.15;}
+.tm[data-member="kartik-sharma"]{--s:1;}
 .tm[data-member="nasreen"]{--s:1.8;}
 .tm[data-member="sallauddin-khan"]{--s:1.55;}
 .tm[data-member="aayush-tiwari"]{--s:1.5;}
@@ -800,9 +800,11 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
     <div class="dept-header">
       <span class="dept-icon">📊</span>
       <span class="dept-name">Performance Marketing</span>
-      <span class="dept-count">11 members</span>
+      <span class="dept-count">13 members</span>
     </div>
     <div class="tm-grid">
+    <article class="tm" data-member="gulshan">       <div class="tm-photo">         <span class="tm-blob" aria-hidden="true"></span>         <div class="tm-img"><img src="/assets/team/cutout/gulshan.webp" alt="Gulshan - Head of Performance - Meta at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>       </div>       <p class="tm-role">Head of Performance - Meta</p>       <h3 class="tm-name">Gulshan</h3>     </article>
+    <article class="tm" data-member="tanmay">       <div class="tm-photo">         <span class="tm-blob" aria-hidden="true"></span>         <div class="tm-img"><img src="/assets/team/cutout/tanmay.webp" alt="Tanmay - Sr. Performance Marketing Specialist at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>       </div>       <p class="tm-role">Sr. Performance Marketing Specialist</p>       <h3 class="tm-name">Tanmay</h3>     </article>
     <article class="tm" data-member="gurmendra">
       <div class="tm-photo">
         <span class="tm-blob" aria-hidden="true"></span>
@@ -896,14 +898,14 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
   <div class="dept-section reveal">
     <div class="dept-header">
       <span class="dept-icon">🔍</span>
-      <span class="dept-name">SEO &amp; Content</span>
-      <span class="dept-count">2 members</span>
+      <span class="dept-name">SEO &amp; AI Automation | Business Development</span>
+      <span class="dept-count">4 members</span>
     </div>
     <div class="tm-grid">
     <article class="tm" data-member="mohit">
       <div class="tm-photo">
         <span class="tm-blob" aria-hidden="true"></span>
-        <div class="tm-img"><img src="/assets/team/cutout/mohit.webp" alt="Mohit - Sr. SEO Specialist at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
+        <div class="tm-img"><img src="/assets/team/cutout/mohit.webp?v=2" alt="Mohit - Sr. SEO Specialist at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
       </div>
       <p class="tm-role">Sr. SEO Specialist</p>
       <h3 class="tm-name">Mohit</h3>
@@ -911,11 +913,13 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
     <article class="tm" data-member="kartik-sharma">
       <div class="tm-photo">
         <span class="tm-blob" aria-hidden="true"></span>
-        <div class="tm-img"><img src="/assets/team/cutout/kartik-sharma.webp" alt="Kartik Sharma - SEO Executive and AI Automation Expert at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
+        <div class="tm-img"><img src="/assets/team/cutout/kartik-sharma.webp?v=2" alt="Kartik Sharma - SEO Executive and AI Automation Expert at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
       </div>
       <p class="tm-role">SEO Executive and AI Automation Expert</p>
       <h3 class="tm-name">Kartik Sharma</h3>
     </article>
+    <article class="tm" data-member="vinay-arora">       <div class="tm-photo">         <span class="tm-blob" aria-hidden="true"></span>         <div class="tm-img"><img src="/assets/team/cutout/vinay-arora.webp" alt="Vinay Arora - Business Development Executive at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>       </div>       <p class="tm-role">Business Development Executive</p>       <h3 class="tm-name">Vinay Arora</h3>     </article>
+    <article class="tm" data-member="tanuj">       <div class="tm-photo">         <span class="tm-blob" aria-hidden="true"></span>         <div class="tm-img"><img src="/assets/team/cutout/tanuj.webp" alt="Tanuj - AI Intern at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>       </div>       <p class="tm-role">AI Intern</p>       <h3 class="tm-name">Tanuj</h3>     </article>
     </div>
   </div>
   <div class="dept-section reveal">
@@ -1105,7 +1109,7 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
           <div class="role-dot"></div>
           <div class="role-info">
             <div class="role-title">SEO Specialist</div>
-            <div class="role-dept">SEO & Content · Delhi / Remote</div>
+            <div class="role-dept">SEO & AI Automation | Business Development · Delhi / Remote</div>
           </div>
           <span class="role-type">Full-time</span>
           <span class="role-arrow">↗</span>
@@ -1123,7 +1127,7 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
           <div class="role-dot"></div>
           <div class="role-info">
             <div class="role-title">Content Strategist</div>
-            <div class="role-dept">SEO & Content · Remote</div>
+            <div class="role-dept">SEO & AI Automation | Business Development · Remote</div>
           </div>
           <span class="role-type">Contract</span>
           <span class="role-arrow">↗</span>
