@@ -123,6 +123,14 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:ce
 .leader-note.n1{top:.9rem;right:.4rem;text-align:left;transform:rotate(-6deg);}
 .leader-note.n2{bottom:1rem;right:2.4rem;transform:rotate(-3deg);}
 .leader-spark{position:absolute;right:1.3rem;bottom:1.1rem;width:44px;height:44px;opacity:.5;}
+@media(min-width:1101px){
+.leadership-grid{grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.leader-card{grid-template-columns:1fr;gap:1rem;}
+.leader-photo{min-height:360px;}
+.leader-info{padding:.3rem .8rem .9rem;}
+.leader-note.n1{top:.2rem;right:.8rem;}
+.leader-note.n2{bottom:.7rem;right:1rem;}
+}
 
 /* ── TEAM GRID ── */
 .team-section{padding:0 4rem 7rem;}
@@ -598,7 +606,7 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
 .tm[data-member="nitin"]{--s:1;}
 .tm[data-member="mohit"]{--s:1.15;}
 .tm[data-member="kartik-sharma"]{--s:1;}
-.tm[data-member="nasreen"]{--s:1.8;}
+.tm[data-member="nasreen"]{--s:1;}
 .tm[data-member="sallauddin-khan"]{--s:1.55;}
 .tm[data-member="aayush-tiwari"]{--s:1.5;}
 .tm[data-member="dhruv"]{--s:1.6;}
@@ -729,6 +737,27 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
       </div>
     </div>
 
+    <!-- LEADER 3 - Gurmendra, Partner -->
+    <div class="leader-card reveal">
+      <div class="leader-photo">
+        <img src="/assets/team/cutout/gurmendra-partner.webp" alt="Gurmendra - Partner at Per4mance Guru, Digital Marketing Agency Delhi" width="1055" height="1491" loading="lazy" decoding="async">
+      </div>
+      <div class="leader-info">
+        <div class="leader-designation">Partner</div>
+        <div class="leader-name">Gurmendra</div>
+        <p class="leader-bio">Helping brands grow with smarter marketing and a clear strategy. Growing a brand takes more than running ads &mdash; it takes the right strategy, strong creatives and consistent optimisation. Gurmendra works with brands to build marketing strategies around their business goals, reach the right audience, spot opportunities across the customer journey and make smarter decisions using data and insights.</p>
+        <div class="leader-skills">
+          <span class="skill-tag">Strategy First</span>
+          <span class="skill-tag">Data &amp; Insights</span>
+          <span class="skill-tag">Sustainable Growth</span>
+        </div>
+        <div class="leader-socials">
+          <a href="mailto:hello@per4mance.guru" class="social-link" title="Email" aria-label="Email Gurmendra"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+        <span class="leader-note n2">strategy before execution</span>
+      </div>
+    </div>
+
   </div>
 </section>
 <!-- ── TEAM BY DEPARTMENT ── -->
@@ -737,17 +766,9 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
     <div class="dept-header">
       <span class="dept-icon">📊</span>
       <span class="dept-name">Performance Marketing</span>
-      <span class="dept-count">13 members</span>
+      <span class="dept-count">12 members</span>
     </div>
     <div class="tm-grid">
-    <article class="tm" data-member="gurmendra">
-      <div class="tm-photo">
-        <span class="tm-blob" aria-hidden="true"></span>
-        <div class="tm-img"><img src="/assets/team/cutout/gurmendra.webp" alt="Gurmendra - Senior Media Buyer at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
-      </div>
-      <p class="tm-role">Senior Media Buyer</p>
-      <h3 class="tm-name">Gurmendra</h3>
-    </article>
     <article class="tm" data-member="gulshan">       <div class="tm-photo">         <span class="tm-blob" aria-hidden="true"></span>         <div class="tm-img"><img src="/assets/team/cutout/gulshan.webp" alt="Gulshan - Head of Performance at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>       </div>       <p class="tm-role">Head of Performance</p>       <h3 class="tm-name">Gulshan</h3>     </article>
     <article class="tm" data-member="tanmay">       <div class="tm-photo">         <span class="tm-blob" aria-hidden="true"></span>         <div class="tm-img"><img src="/assets/team/cutout/tanmay.webp" alt="Tanmay - Sr. Performance Marketing Specialist at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>       </div>       <p class="tm-role">Sr. Performance Marketing Specialist</p>       <h3 class="tm-name">Tanmay</h3>     </article>
     <article class="tm" data-member="dheeraj">
@@ -869,7 +890,7 @@ nav#sitenav.open .nav-links,nav#snav.open .nav-links,nav#nav.open .nav-links,nav
     <article class="tm" data-member="nasreen">
       <div class="tm-photo">
         <span class="tm-blob" aria-hidden="true"></span>
-        <div class="tm-img"><img src="/assets/team/cutout/nasreen.webp" alt="Nasreen - Sr. Graphic Designer at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
+        <div class="tm-img"><img src="/assets/team/cutout/nasreen.webp?v=2" alt="Nasreen - Sr. Graphic Designer at Per4mance Guru" width="480" height="480" loading="lazy" decoding="async"></div>
       </div>
       <p class="tm-role">Sr. Graphic Designer</p>
       <h3 class="tm-name">Nasreen</h3>
