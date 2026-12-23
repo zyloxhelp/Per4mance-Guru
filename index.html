@@ -510,6 +510,30 @@ nav#sitenav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-
   }
   .nav-cta:hover { background: var(--coral-light); transform: translateY(-1px); }
 
+  /* HERO VISUAL v2 - one combined animated dashboard illustration (SVG + CSS, no real data) */
+.hv2{position:relative;z-index:2;flex:1;min-width:0;display:flex;align-items:center;justify-content:center;}
+.hv2 svg{width:100%;max-width:560px;height:auto;overflow:visible;animation:h2f 8s ease-in-out infinite;}
+@keyframes h2f{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.hv2 .panel{fill:rgba(255,255,255,.04);stroke:rgba(232,84,58,.24);stroke-width:1}
+.hv2 .gl{stroke:rgba(255,255,255,.06);stroke-width:1}
+.hv2 text{font-family:Calibri,'Trebuchet MS',sans-serif;font-size:10px;fill:rgba(255,255,255,.45);letter-spacing:.08em;text-transform:uppercase}
+.hv2 .bar{transform-box:fill-box;transform-origin:50% 100%;animation:h2b 10s cubic-bezier(.2,.8,.2,1) infinite both;animation-delay:calc(var(--i)*.12s)}
+@keyframes h2b{0%{transform:scaleY(0);opacity:0}4%{opacity:1}22%{transform:scaleY(1)}90%{transform:scaleY(1);opacity:1}97%,100%{transform:scaleY(1);opacity:0}}
+.hv2 .line,.hv2 .lineg{stroke-dasharray:1;stroke-dashoffset:1;animation:h2d 10s cubic-bezier(.45,.05,.25,1) infinite both;animation-delay:.4s}
+@keyframes h2d{0%,12%{stroke-dashoffset:1;opacity:0}14%{opacity:1}48%{stroke-dashoffset:0;opacity:1}90%{stroke-dashoffset:0;opacity:1}97%,100%{stroke-dashoffset:0;opacity:0}}
+.hv2 .head{transform-box:fill-box;transform-origin:50% 50%;opacity:0;animation:h2h 10s ease infinite both;animation-delay:.4s}
+@keyframes h2h{0%,46%{opacity:0;transform:scale(.4)}52%{opacity:1;transform:scale(1.15)}56%{transform:scale(1)}90%{opacity:1}97%,100%{opacity:0}}
+.hv2 .fn{transform-box:fill-box;transform-origin:0 50%;animation:h2n 10s cubic-bezier(.2,.8,.2,1) infinite both;animation-delay:calc(1.4s + var(--i)*.2s)}
+@keyframes h2n{0%{transform:scaleX(0);opacity:0}4%{opacity:1}22%{transform:scaleX(1)}90%{transform:scaleX(1);opacity:1}97%,100%{opacity:0;transform:scaleX(1)}}
+.hv2 .ring{fill:none;stroke-width:15;stroke-dashoffset:var(--o);stroke-dasharray:var(--l) 100;animation:h2r 10s ease infinite both;animation-delay:calc(1.8s + var(--i)*.2s)}
+@keyframes h2r{0%{stroke-dasharray:0 100;opacity:0}4%{opacity:1}28%{stroke-dasharray:var(--l) 100}90%{stroke-dasharray:var(--l) 100;opacity:1}97%,100%{opacity:0;stroke-dasharray:var(--l) 100}}
+.hv2 .pulse{transform-box:fill-box;transform-origin:50% 50%;animation:h2p 3s ease-in-out infinite}
+@keyframes h2p{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:.9;transform:scale(1.4)}}
+.hv2 .dust circle{fill:#F5EDE3;animation:h2u 6s ease-in-out infinite;animation-delay:calc(var(--d)*1s)}
+@keyframes h2u{0%,100%{transform:translateY(0);opacity:.1}50%{transform:translateY(-18px);opacity:.7}}
+@media (max-width:1024px){.hv2{display:none}}
+@media (prefers-reduced-motion:reduce){.hv2 *{animation:none!important}.hv2 .line,.hv2 .lineg{stroke-dashoffset:0}.hv2 .head{opacity:1}}
+
   /* HERO */
   .hero {
     min-height: 100vh;
@@ -1632,6 +1656,57 @@ body.pgl-loading {
       <a href="/contact.html" class="btn-ghost">View Services</a>
     </div>
   </div>
+  <div class="hv2" aria-hidden="true">
+  <svg viewBox="0 0 560 520" role="presentation" focusable="false">
+    <defs>
+      <linearGradient id="h2b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".6" stop-color="#fff" stop-opacity=".06"/><stop offset="1" stop-color="#E8543A" stop-opacity=".18"/></linearGradient>
+      <linearGradient id="h2c" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#C43F27"/><stop offset=".55" stop-color="#E8543A"/><stop offset="1" stop-color="#FF6B52"/></linearGradient>
+      <filter id="h2g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    </defs>
+    <g class="dust"><circle cx="30" cy="60" r="2" style="--d:0"/><circle cx="530" cy="20" r="1.6" style="--d:1"/><circle cx="270" cy="285" r="1.8" style="--d:2"/><circle cx="545" cy="290" r="2" style="--d:3"/><circle cx="8" cy="290" r="1.6" style="--d:1.5"/></g>
+
+    <!-- main card: growth -->
+    <rect class="panel" x="10" y="10" width="540" height="270" rx="20"/>
+    <text x="30" y="38">Performance</text><circle cx="22" cy="34" r="3" fill="#E8543A"/>
+    <path class="gl" d="M30 70H530M30 115H530M30 160H530M30 205H530M30 250H530" fill="none"/>
+    <rect class="bar" style="--i:0" x="46" y="210" width="40" height="40" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    <rect class="bar" style="--i:1" x="114" y="184" width="40" height="66" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    <rect class="bar" style="--i:2" x="182" y="158" width="40" height="92" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    <rect class="bar" style="--i:3" x="250" y="132" width="40" height="118" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    <rect class="bar" style="--i:4" x="318" y="102" width="40" height="148" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    <rect class="bar" style="--i:5" x="386" y="70" width="40" height="180" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    <rect class="bar" style="--i:6" x="454" y="38" width="40" height="212" rx="5" fill="url(#h2b)" stroke="rgba(245,237,227,.16)"/>
+    
+    <path class="lineg" pathLength="1" d="M34 236 C130 226 190 186 280 146 S440 66 516 40" fill="none" stroke="#E8543A" stroke-width="14" stroke-linecap="round" filter="url(#h2g)" opacity=".75"/>
+    <path class="line" pathLength="1" d="M34 236 C130 226 190 186 280 146 S440 66 516 40" fill="none" stroke="url(#h2c)" stroke-width="5" stroke-linecap="round"/>
+    <g transform="translate(516 40) rotate(-30)"><g class="head"><polygon points="12,0 -16,-12 -9,0 -16,12" fill="#FF6B52"/></g></g>
+    <circle class="pulse" cx="516" cy="40" r="6" fill="#E8543A"/>
+
+    <!-- funnel card -->
+    <rect class="panel" x="10" y="296" width="262" height="214" rx="18"/>
+    <text x="28" y="322">Lead funnel</text>
+    <rect class="fn" style="--i:0" x="28" y="340" width="226" height="26" rx="6" fill="rgba(245,237,227,.17)"/>
+    <rect class="fn" style="--i:1" x="28" y="374" width="178" height="26" rx="6" fill="rgba(245,237,227,.27)"/>
+    <rect class="fn" style="--i:2" x="28" y="408" width="124" height="26" rx="6" fill="rgba(232,84,58,.55)"/>
+    <rect class="fn" style="--i:3" x="28" y="442" width="70" height="26" rx="6" fill="#E8543A"/>
+    <text x="36" y="357" style="fill:#fff;fill-opacity:.7">Visitors</text><text x="36" y="391" style="fill:#fff;fill-opacity:.7">Leads</text><text x="36" y="425" style="fill:#fff;fill-opacity:.85">Qualified</text><text x="36" y="459" style="fill:#fff">Sales</text>
+
+    <!-- donut card -->
+    <rect class="panel" x="288" y="296" width="262" height="214" rx="18"/>
+    <text x="306" y="322">Channel mix</text>
+    <g transform="translate(375 420) rotate(-90)">
+      <circle r="50" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="15"/>
+      <circle class="ring" style="--l:38;--o:0;--i:0" r="50" pathLength="100" stroke="#E8543A"/>
+      <circle class="ring" style="--l:26;--o:-38;--i:1" r="50" pathLength="100" stroke="#FF6B52"/>
+      <circle class="ring" style="--l:20;--o:-64;--i:2" r="50" pathLength="100" stroke="#F5EDE3"/>
+      <circle class="ring" style="--l:16;--o:-84;--i:3" r="50" pathLength="100" stroke="rgba(245,237,227,.35)"/>
+    </g>
+    <circle cx="452" cy="390" r="4" fill="#E8543A"/><text x="462" y="394">Meta</text>
+    <circle cx="452" cy="412" r="4" fill="#FF6B52"/><text x="462" y="416">Google</text>
+    <circle cx="452" cy="434" r="4" fill="#F5EDE3"/><text x="462" y="438">SEO</text>
+    <circle cx="452" cy="456" r="4" fill="rgba(245,237,227,.4)"/><text x="462" y="460">Social</text>
+  </svg>
+</div>
   <div class="hero-scroll">
     <div class="scroll-line"></div>
     <span>Scroll</span>
